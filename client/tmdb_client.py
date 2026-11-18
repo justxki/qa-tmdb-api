@@ -1,6 +1,7 @@
 import requests
 from config import (HEADERS, CONTENT_HEADERS, LIST_URI,
-                    CREATE_REQ_TOKEN_URI, CREATE_V3_SESSION_URI)
+                    CREATE_REQ_TOKEN_URI, CREATE_V3_SESSION_URI,
+                    MOVIE)
 
 class TMDBClient:
     def __init__(self):
@@ -9,6 +10,7 @@ class TMDBClient:
         self.list_uri = LIST_URI
         self.create_req_token_uri = CREATE_REQ_TOKEN_URI
         self.create_v3_session_uri = CREATE_V3_SESSION_URI
+        self.movie = MOVIE
 
     def create_new_req_token(self):
         response = requests.get(self.create_req_token_uri, headers=self.headers)
@@ -41,3 +43,12 @@ class TMDBClient:
         payload = {"media_id": med_id}
         response = requests.post(f"{self.list_uri}/{list_id}/remove_item", headers=self.content_headers, json=payload)
         return response
+
+    def clear_list(self, list_id):
+        response = requests.post(f"{self.list_uri}/{list_id}/clear", headers=self.headers, params={"confirm": "true"})
+        return response
+
+    def get_movie_details(self, movie_id):
+        response = requests.get(f"{self.movie}/{movie_id}", headers=self.headers)
+        return response
+

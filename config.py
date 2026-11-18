@@ -12,3 +12,4 @@ CONTENT_HEADERS = {"accept": "application/json", "content-type": "application/js
 CREATE_REQ_TOKEN_URI = "https://api.themoviedb.org/3/authentication/token/new"
 CREATE_V3_SESSION_URI = "https://api.themoviedb.org/3/authentication/session/new"
 LIST_URI = "https://api.themoviedb.org/3/list"
+MOVIE = "https://api.themoviedb.org/3/movie"

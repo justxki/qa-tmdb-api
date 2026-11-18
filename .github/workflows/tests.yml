@@ -11,4 +11,4 @@ jobs:
         with:
           python-version: "3.14"
       - run: pip install -r requirements.txt
-      - run: python -m pytest -k "mock" -v
+      - run: python -m pytest -m mocked -v

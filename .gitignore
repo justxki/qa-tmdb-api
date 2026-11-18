@@ -21,4 +21,5 @@ secrets.json
 
 #Files
 get_session_id.py
-
+*jsonconftest.json
+*json_object_pract.py

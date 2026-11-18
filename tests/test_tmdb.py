@@ -74,3 +74,42 @@ def test_v3_session_with_bad_request_token(tmdb):
     assert "Session denied" in response.json()["status_message"]
     assert response.json()["success"] == False
 
+def test_clear_list(tmdb, temp_list):
+    med_id = 550
+    response = tmdb.add_movie_to_list(temp_list, med_id)
+    assert response.status_code == 201
+    response2 = tmdb.clear_list(temp_list)
+    assert response2.status_code == 201
+    assert "updated successfully" in response2.json()["status_message"]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+def test_get_movie_details(tmdb):
+    movie_id = 550
+    response = tmdb.get_movie_details(movie_id)
+    assert response.json()["title"] == "Fight Club"
+    assert response.status_code == 200
+
+
+

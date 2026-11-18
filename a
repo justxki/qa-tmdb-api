@@ -1,0 +1,24 @@
+[1mdiff --git a/.gitignore b/.gitignore[m
+[1mindex 18b484d..199ff02 100644[m
+[1m--- a/.gitignore[m
+[1m+++ b/.gitignore[m
+[36m@@ -21,4 +21,5 @@[m [msecrets.json[m
+ [m
+ #Files[m
+ get_session_id.py[m
+[31m-[m
+[32m+[m[32m*jsonconftest.json[m
+[32m+[m[32m*json_object_pract.py[m
+[1mdiff --git a/config.py b/config.py[m
+[1mindex 09fc17f..6dc0673 100644[m
+[1m--- a/config.py[m
+[1m+++ b/config.py[m
+[36m@@ -11,4 +11,5 @@[m [mCONTENT_HEADERS = {"accept": "application/json", "content-type": "application/js[m
+     "Authorization": f"Bearer {TMDB_TOKEN}"}[m
+ CREATE_REQ_TOKEN_URI = "https://api.themoviedb.org/3/authentication/token/new"[m
+ CREATE_V3_SESSION_URI = "https://api.themoviedb.org/3/authentication/session/new"[m
+[31m-LIST_URI = "https://api.themoviedb.org/3/list"[m
+\ No newline at end of file[m
+[32m+[m[32mLIST_URI = "https://api.themoviedb.org/3/list"[m
+[32m+[m[32mMOVIE = "https://api.themoviedb.org/3/movie"[m
+\ No newline at end of file[m
