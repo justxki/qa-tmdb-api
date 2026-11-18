@@ -1,5 +1,7 @@
 # qa-tmdb-api
 
+[![Tests](https://github.com/justxki/qa-tmdb-api/actions/workflows/tests.yml/badge.svg)](https://github.com/justxki/qa-tmdb-api/actions/workflows/tests.yml)
+
 QA automation suite for [TMDB's public API](https://developer.themoviedb.org/reference/intro/getting-started) using pytest and requests. Covers list CRUD operations, auth flow, and negative cases.
 
 ## Setup
